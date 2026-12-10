@@ -1,0 +1,242 @@
+{
+  "tests": [
+    {
+      "id": "fit",
+      "name": "Деталь внутри камеры",
+      "sections": 1,
+      "contacts": 0,
+      "pins": 0,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 0.0,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 0.0,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "volume_mm3": 183600.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "limit",
+      "name": "Точное совпадение с пределом",
+      "sections": 1,
+      "contacts": 0,
+      "pins": 0,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 0.0,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 0.0,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "volume_mm3": 884736.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "over",
+      "name": "Превышение на 0,125 мм",
+      "sections": 2,
+      "contacts": 1,
+      "pins": 1,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 2.1785351300707134e-13,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 0.00011583135103597318,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "volume_mm3": 184560.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "tower",
+      "name": "Разрез по высоте",
+      "sections": 2,
+      "contacts": 1,
+      "pins": 1,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 0.0,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 0.00011583136235327507,
+      "grid": [
+        1,
+        1,
+        2
+      ],
+      "volume_mm3": 328000.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "plate",
+      "name": "Плита на четыре секции",
+      "sections": 4,
+      "contacts": 4,
+      "pins": 3,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 2.8171909249863347e-12,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 0.0003193383651446527,
+      "grid": [
+        2,
+        2,
+        1
+      ],
+      "volume_mm3": 453600.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "block",
+      "name": "Объемная сетка 2 x 2 x 2",
+      "sections": 8,
+      "contacts": 12,
+      "pins": 7,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 6.430966870141219e-12,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 0.0009316727958507552,
+      "grid": [
+        2,
+        2,
+        2
+      ],
+      "volume_mm3": 2281216.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "thin",
+      "name": "Стык тонкой пластины",
+      "sections": 2,
+      "contacts": 1,
+      "pins": 0,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 0.0,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 4.547473508864641e-13,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "volume_mm3": 24000.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "bore",
+      "name": "Тело со сквозным каналом",
+      "sections": 2,
+      "contacts": 1,
+      "pins": 1,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 3.277378368693462e-13,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 8.058761208585164e-05,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "volume_mm3": 374772.3511022228,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "arch",
+      "name": "Два тела в одной ячейке",
+      "sections": 3,
+      "contacts": 2,
+      "pins": 2,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 1.1606029339064514e-13,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 0.00020926115922568578,
+      "grid": [
+        1,
+        1,
+        2
+      ],
+      "volume_mm3": 261448.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "offset",
+      "name": "Отрицательные координаты",
+      "sections": 2,
+      "contacts": 1,
+      "pins": 1,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 6.511458039426543e-14,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 8.162130418028182e-05,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "volume_mm3": 313632.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "glue",
+      "name": "Режим без штифтов",
+      "sections": 2,
+      "contacts": 1,
+      "pins": 0,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 0.0,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 0.0,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "volume_mm3": 313632.0,
+      "split_error_mm3": 0.0
+    },
+    {
+      "id": "guide",
+      "name": "Настольный держатель кабеля",
+      "sections": 2,
+      "contacts": 1,
+      "pins": 1,
+      "max_excess_mm": 0.0,
+      "max_overlap_mm3": 7.149836278586008e-14,
+      "pin_overlap_mm3": 0.0,
+      "difference_mm3": 8.162130451674538e-05,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "volume_mm3": 313632.0,
+      "split_error_mm3": 0.0
+    }
+  ],
+  "rejected": [
+    {
+      "id": "open",
+      "message": "Нужна замкнутая STL-сетка с согласованной наружной ориентацией граней."
+    },
+    {
+      "id": "damaged",
+      "message": "Некорректная длина или заголовок STL."
+    },
+    {
+      "id": "margin",
+      "message": "После вычета двух полей по каждой оси должно оставаться место."
+    },
+    {
+      "id": "nan",
+      "message": "Введите конечные числовые размеры в миллиметрах."
+    },
+    {
+      "id": "count",
+      "message": "Получилось более 125 ячеек. Проверьте единицы и область печати."
+    }
+  ]
+}

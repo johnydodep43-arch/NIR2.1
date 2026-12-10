@@ -1,0 +1,198 @@
+[
+  {
+    "file": "01_Брусок_внутри_камеры.stl",
+    "scenario": "fit",
+    "description": "Деталь внутри камеры",
+    "size_mm": [
+      85.0,
+      54.0,
+      40.0
+    ],
+    "pins_enabled": true,
+    "sections": 1,
+    "contacts": 0,
+    "pins": 0
+  },
+  {
+    "file": "02_Куб_по_границе.stl",
+    "scenario": "limit",
+    "description": "Точное совпадение с пределом",
+    "size_mm": [
+      96.0,
+      96.0,
+      96.0
+    ],
+    "pins_enabled": true,
+    "sections": 1,
+    "contacts": 0,
+    "pins": 0
+  },
+  {
+    "file": "03_Превышение_границы.stl",
+    "scenario": "over",
+    "description": "Превышение на 0,125 мм",
+    "size_mm": [
+      96.125,
+      48.0,
+      40.0
+    ],
+    "pins_enabled": true,
+    "sections": 2,
+    "contacts": 1,
+    "pins": 1
+  },
+  {
+    "file": "04_Высокая_стойка.stl",
+    "scenario": "tower",
+    "description": "Разрез по высоте",
+    "size_mm": [
+      50.0,
+      40.0,
+      164.0
+    ],
+    "pins_enabled": true,
+    "sections": 2,
+    "contacts": 1,
+    "pins": 1
+  },
+  {
+    "file": "05_Плита.stl",
+    "scenario": "plate",
+    "description": "Плита на четыре секции",
+    "size_mm": [
+      162.0,
+      140.0,
+      20.0
+    ],
+    "pins_enabled": true,
+    "sections": 4,
+    "contacts": 4,
+    "pins": 3
+  },
+  {
+    "file": "06_Объемный_блок.stl",
+    "scenario": "block",
+    "description": "Объемная сетка 2 x 2 x 2",
+    "size_mm": [
+      152.0,
+      134.0,
+      112.0
+    ],
+    "pins_enabled": true,
+    "sections": 8,
+    "contacts": 12,
+    "pins": 7
+  },
+  {
+    "file": "07_Тонкая_пластина.stl",
+    "scenario": "thin",
+    "description": "Стык тонкой пластины",
+    "size_mm": [
+      160.0,
+      50.0,
+      3.0
+    ],
+    "pins_enabled": true,
+    "sections": 2,
+    "contacts": 1,
+    "pins": 0
+  },
+  {
+    "file": "08_Корпус_с_каналом.stl",
+    "scenario": "bore",
+    "description": "Тело со сквозным каналом",
+    "size_mm": [
+      144.0,
+      58.0,
+      54.0
+    ],
+    "pins_enabled": true,
+    "sections": 2,
+    "contacts": 1,
+    "pins": 1
+  },
+  {
+    "file": "09_Стойки_с_перемычкой.stl",
+    "scenario": "arch",
+    "description": "Два тела в одной ячейке",
+    "size_mm": [
+      70.0,
+      44.0,
+      156.0
+    ],
+    "pins_enabled": true,
+    "sections": 3,
+    "contacts": 2,
+    "pins": 2
+  },
+  {
+    "file": "10_Держатель_со_сдвигом.stl",
+    "scenario": "offset",
+    "description": "Отрицательные координаты",
+    "size_mm": [
+      174.0,
+      54.0,
+      42.0
+    ],
+    "pins_enabled": true,
+    "sections": 2,
+    "contacts": 1,
+    "pins": 1
+  },
+  {
+    "file": "11_Держатель_кабеля.stl",
+    "scenario": "glue",
+    "description": "Режим без штифтов",
+    "size_mm": [
+      174.0,
+      54.0,
+      42.0
+    ],
+    "pins_enabled": false,
+    "sections": 2,
+    "contacts": 1,
+    "pins": 0
+  },
+  {
+    "file": "11_Держатель_кабеля.stl",
+    "scenario": "guide",
+    "description": "Настольный держатель кабеля",
+    "size_mm": [
+      174.0,
+      54.0,
+      42.0
+    ],
+    "pins_enabled": true,
+    "sections": 2,
+    "contacts": 1,
+    "pins": 1
+  },
+  {
+    "file": "12_Книжный_упор.stl",
+    "scenario": "shelf",
+    "description": "Книжный упор",
+    "size_mm": [
+      145.0,
+      68.0,
+      112.0
+    ],
+    "pins_enabled": true,
+    "sections": 3,
+    "contacts": 2,
+    "pins": 1
+  },
+  {
+    "file": "13_Лоток_на_два_отделения.stl",
+    "scenario": "tray",
+    "description": "Лоток на два отделения",
+    "size_mm": [
+      156.0,
+      76.0,
+      32.0
+    ],
+    "pins_enabled": true,
+    "sections": 2,
+    "contacts": 1,
+    "pins": 0
+  }
+]
